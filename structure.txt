@@ -1,0 +1,22 @@
+Features
+Add email records.
+View all emails.
+Search emails by sender or subject.
+Categorize emails into Work, Personal, Education, and Important.
+Mark emails as read or unread.
+Delete emails.
+Filter emails by category.
+Display inbox statistics.
+Store records in JSON.
+Automatically generate unique email IDs.
+
+1. Folder structure:
+Personal_Email_Organizer/
+│
+├── main.py
+├── email_manager.py
+├── storage.py
+├── emails.json
+├── requirements.txt
+├── .gitignore
+└── README.md
